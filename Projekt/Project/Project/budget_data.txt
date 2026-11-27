@@ -1,0 +1,7 @@
+I 1000 15-05-2024 Wyplata
+E 150.5 20-05-2024 Zakupy_Biedronka 0
+I 1000 15-05-2026 Wyplata
+E 150.5 16-05-2026 Tankowanie 1
+I 1000 15-05-2025 Dochod
+I 100 16-05-2005 Opis
+E 200 10-06-2025 Zakupy 1
